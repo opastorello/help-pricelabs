@@ -428,7 +428,7 @@ def write_catalog(categories, articles, portal_id, dry_run):
         'portalId': portal_id,
         'locale': LOCALE,
         'categories': categories,
-        'articles': sorted(articles, key=lambda a: (a['category'], a['title'].lower())),
+        'articles': sorted(articles, key=lambda a: (a['category'], a['title'].lower(), a['permalink'])),
     }
     path = os.path.join(BASE_DIR, 'catalog.json')
     if os.path.exists(path) and not dry_run:
