@@ -2,7 +2,7 @@
 
 > Markdown mirror of the [PriceLabs Knowledge Base](https://help.pricelabs.co/portal/en/kb/pricelabs) — auto-updated daily via GitHub Actions.
 
-[![CI](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml) <!-- badge:files -->![485 files](https://img.shields.io/badge/files-485-blue)<!-- /badge --> <!-- badge:date -->![2026-12-28](https://img.shields.io/badge/updated-2026--12--28-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml) <!-- badge:files -->![485 files](https://img.shields.io/badge/files-485-blue)<!-- /badge --> <!-- badge:date -->![2026-12-29](https://img.shields.io/badge/updated-2026--12--29-green)<!-- /badge -->
 
 **Source:** https://help.pricelabs.co/portal/en/kb/pricelabs · **Language:** English (original) · **Format:** one `.md` file per article, with YAML frontmatter (title, permalink, updated date and source URL).
 
