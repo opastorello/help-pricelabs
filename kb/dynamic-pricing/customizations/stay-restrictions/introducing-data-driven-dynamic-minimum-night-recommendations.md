@@ -4,7 +4,7 @@ permalink: "introducing-data-driven-dynamic-minimum-night-recommendations"
 article_id: "388498000073738605"
 source: "https://help.pricelabs.co/portal/en/kb/articles/introducing-data-driven-dynamic-minimum-night-recommendations"
 category: "dynamic-pricing/customizations/stay-restrictions"
-updated: "2026-12-15"
+updated: "2026-12-30"
 created: "2022-06-03"
 tags: "stay restrictions, min los, minimum night setttings, min-stay, min-nights, min stay"
 ---
@@ -39,13 +39,14 @@ When our tool picks up a different minimum stay for seasonal months, you can cli
 
 At the core of our minimum stay recommendation engine is "*opportunity cost*". In simple terms, selling a couple of nights 11 months out brings some "*guaranteed revenue*" (the revenue from those two nights). This feels great, and barring a cancellation, you are now guaranteed certain income for that month. However, for the dates surrounding the two nights that got booked, the chances of getting booked reduces pretty drastically. That drop in potential revenue from nights around the booked dates is the "*opportunity cost*".
 
-To illustrate this, consider the example below showing a calendar with 10 days and 2 nights (15th and 16th of the month) booked with a 2 nights stay.![image](https://t3381668.p.clickup-attachments.com/t3381668/978e2a24-05d2-43da-a342-a11deb95e894/image.png)
+To illustrate this:
 
-Now let's focus on the previous night (the 14th) and as an example, overlay the possible 4 night reservations that could book the 14th night:![image](https://t3381668.p.clickup-attachments.com/t3381668/1abb0392-a9c6-49c0-9273-ec200e63fac4/image.png)
+1. Consider the example below showing a calendar with 10 days and 2 nights (15th and 16th of the month) booked with a 2 nights stay.
 
-Because the 15th isn't available, the last 3 of those potential bookings aren't really possible anymore.![image](https://t3381668.p.clickup-attachments.com/t3381668/e52ac3a4-b807-4de6-8e71-e0708f820411/image.png)
+2. Now let's focus on the previous night (the 14th) and as an example, overlay the possible 4 night reservations that could book the 14th night because the 15th isn't available and the last 3 of those potential bookings aren't really possible anymore.
 
-Once the 2 nights (15th & 16th) are booked, it's not just the 14th that experiences a drop in potential demand, but also other nights around it. For example, a lot of week long stays that would have previously booked the 11th will now not be able to.
+3. Once the 2 nights (15th & 16th) are booked, it's not just the 14th that experiences a drop in potential demand, but also other nights around it. For example, a lot of week long stays that would have previously booked the 11th will now not be able to.
+
 The question remains - how many of these longer bookings that could potentially bring larger revenue (by also booking the 14th and other adjacent nights) do we forecast in the market?
 
 - If not many longer bookings are expected, the opportunity cost is low and we should take the guaranteed revenue from that short booking.

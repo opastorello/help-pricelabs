@@ -4,7 +4,7 @@ permalink: "streamline"
 article_id: "388498000006733091"
 source: "https://help.pricelabs.co/portal/en/kb/articles/streamline"
 category: "dynamic-pricing/integration/n-s"
-updated: "2026-12-24"
+updated: "2026-12-30"
 created: "2019-08-01"
 tags: "streamline, streamlinevrs"
 ---
@@ -26,7 +26,7 @@ Before proceeding with the integration, keep the following in mind:
 
 3. **Streamline **only **imports listing with renting type "RENTING"**. Hence, if a listing has renting type "NON-RENTING" then those listings will not be imported.
 
-4. Streamline Length of Stay is applicable **only** for the **Y-STD Rate. **Do not add/update the Rate type in the Length of Stay Map in Streamline.
+4. Streamline Length of Stay is applicable **only** for the **Y-STD Rate. **Do not add/update the Rate type in the Length of Stay Map in Streamline. If a your Airbnb, Vrbo or Booking.com rates use a different rate type, including one that copies Y-STD, you may get the nightly price but not the LOS adjustment. Direct and OTA prices won't match, so you should check which rate type each channel uses before turning LOS on. For more information, please see below [Length of Stay Pricing (LOS)](https://help.pricelabs.co/portal/en/kb/articles/streamline#Length_of_Stay_Pricing_LOS)
 
 5. Streamline Length of Stay is applicable only for a maximum **90 night stay**. This is a limitation in Streamline.
 
@@ -251,6 +251,14 @@ you wish to perform bulk operations by selecting the checkbox to the left of the
 3. The table below summarizes the changes you are about to make. Once you have made all
 selections, select **Confirm**.
 ![image](https://help.pricelabs.co/galleryDocuments/edbsnfc4869be3488ae2689ab4f0c00575840d21c05f64805f1c33832046ce7a2ec731f9d649660c346340f066b5c2f7f7fd5?inline=true)
+
+### Turning Off Length Of Stay
+
+1. Turning Length of Stay off in PriceLabs does not remove the LOS maps already in Streamline. They stay active and keep changing prices until they're turned off in Streamline.
+
+2. To fully turn off Length of Stay: turn it off in PriceLabs first, then deactivate every map with "PriceLabsLOSMap_" in the name in Streamline, or ask Streamline support to do it. PriceLabs can't do this through the API, and Streamline support says maps have to be deactivated one at a time.
+
+3. It's safe to deactivate the maps once LOS is off. PriceLabs won't recreate them, and nightly rates keep syncing.
 
 ## How PriceLabs sends length-
 of-stay discounts to Streamline

@@ -2,7 +2,7 @@
 
 > Markdown mirror of the [PriceLabs Knowledge Base](https://help.pricelabs.co/portal/en/kb/pricelabs) — auto-updated daily via GitHub Actions.
 
-[![CI](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml) <!-- badge:files -->![485 files](https://img.shields.io/badge/files-485-blue)<!-- /badge --> <!-- badge:date -->![2026-12-29](https://img.shields.io/badge/updated-2026--12--29-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml) <!-- badge:files -->![488 files](https://img.shields.io/badge/files-488-blue)<!-- /badge --> <!-- badge:date -->![2026-12-31](https://img.shields.io/badge/updated-2026--12--31-green)<!-- /badge -->
 
 **Source:** https://help.pricelabs.co/portal/en/kb/pricelabs · **Language:** English (original) · **Format:** one `.md` file per article, with YAML frontmatter (title, permalink, updated date and source URL).
 
@@ -13,7 +13,7 @@
 | Directory | Files | Description |
 |---|---|---|
 | `kb/account/` | 15 | Account |
-| `kb/dynamic-pricing/` | 390 | Dynamic Pricing |
+| `kb/dynamic-pricing/` | 393 | Dynamic Pricing |
 | `kb/getting-started-with-pricelabs/` | 8 | Getting Started with PriceLabs |
 | `kb/listing-optimizer/` | 9 | Listing Optimizer |
 | `kb/market-dashboards/` | 27 | Market Research |
@@ -157,7 +157,7 @@
 | `creating-and-using-check-in-check-out-profiles.md` | Creating and Using Check-in Check-out Profiles | 2025-09-17 | [link](https://help.pricelabs.co/portal/en/kb/articles/creating-and-using-check-in-check-out-profiles) |
 | `creating-and-using-min-stay-profiles.md` | Creating and Using Minimum Stay Profiles | 2026-12-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/creating-and-using-min-stay-profiles) |
 | `hierarchy-of-minimum-stay-restrictions.md` | Hierarchy of Minimum Stay Restrictions | 2026-12-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/hierarchy-of-minimum-stay-restrictions) |
-| `introducing-data-driven-dynamic-minimum-night-recommendations.md` | How the Minimum Stay Recommendation Engine Works | 2026-12-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/introducing-data-driven-dynamic-minimum-night-recommendations) |
+| `introducing-data-driven-dynamic-minimum-night-recommendations.md` | How the Minimum Stay Recommendation Engine Works | 2026-12-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/introducing-data-driven-dynamic-minimum-night-recommendations) |
 | `understanding-min-nights.md` | Setting Dynamic Minimum Stay Restrictions in PriceLabs | 2026-12-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/understanding-min-nights) |
 | `minimum-stay-on-arrival-vs-minimum-stay-through.md` | Understanding the Difference Between Minimum Stay on Arrival and Minimum Stay Through | 2025-04-01 | [link](https://help.pricelabs.co/portal/en/kb/articles/minimum-stay-on-arrival-vs-minimum-stay-through) |
 | `how-to-rectify-min-stay-setting-errors.md` | What happens when Minimum Stay or Check In/Out restriction is removed from PriceLabs? | 2026-12-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-rectify-min-stay-setting-errors) |
@@ -295,6 +295,7 @@
 | `how-to-integrate-pricelabs-with-gesort.md` | How to Integrate PriceLabs with GESORT | 2026-10-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-gesort) |
 | `how-to-integrate-pricelabs-with-gracesoft.md` | How to Integrate PriceLabs with GraceSoft | 2025-08-05 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-gracesoft) |
 | `how-to-integrate-pricelabs-with-gried.md` | How to Integrate PriceLabs with Gried | 2026-10-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-gried) |
+| `how-to-integrate-pricelabs-with-guesthub.md` | How to Integrate PriceLabs with Guest Hub | 2026-12-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-guesthub) |
 | `how-to-integrate-pricelabs-with-guestnova.md` | How to integrate PriceLabs with GuestNova | 2026-09-11 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-guestnova) |
 | `365villas.md` | How to Integrate PriceLabs with GuestWisely (formerly 365Villas) | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/365villas) |
 | `guesty.md` | How to Integrate PriceLabs with Guesty | 2026-09-20 | [link](https://help.pricelabs.co/portal/en/kb/articles/guesty) |
@@ -378,6 +379,7 @@
 |---|---|---|---|
 | `how-to-integrate-pricelabs-with-net2rent.md` | How to Integrate PriceLabs with Net2rent | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-net2rent) |
 | `newbook.md` | How to Integrate PriceLabs with NewBook | 2026-10-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/newbook) |
+| `how-to-integrate-pricelabs-with-nidflow.md` | How to Integrate PriceLabs with NidFlow | 2026-12-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-nidflow) |
 | `noe.md` | How to Integrate PriceLabs with Noé | 2026-08-17 | [link](https://help.pricelabs.co/portal/en/kb/articles/no%C3%A9) |
 | `octorate.md` | How to Integrate PriceLabs with Octorate | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/octorate) |
 | `how-to-integrate-pricelabs-with-host-it.md` | How to Integrate PriceLabs with OkupAI (Host-it) | 2026-01-14 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-host-it) |
@@ -388,6 +390,7 @@
 | `how-to-integrate-pricelabs-with-platformstay.md` | How to Integrate PriceLabs with PlatformStay | 2026-07-07 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-platformstay) |
 | `how-to-integrate-pricelabs-with-pmsconciergerie.md` | How to Integrate PriceLabs with PMS Conciergerie | 2026-11-26 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-pmsconciergerie) |
 | `how-to-integrate-pricelabs-with-previo.md` | How to Integrate PriceLabs with Previo | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-previo) |
+| `how-to-integrate-pricelabs-with-prohostai-21-12-2026.md` | How to Integrate PriceLabs with ProhostAI | 2026-12-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-prohostai-21-12-2026) |
 | `how-to-integrate-pricelabs-with-propertystack.md` | How to Integrate PriceLabs with PropertyStack | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-propertystack) |
 | `how-to-integrate-pricelabs-with-purestay.md` | How to Integrate PriceLabs with Purestay | 2026-12-04 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-purestay) |
 | `how-to-integrate-pricelabs-with-qloapps-cm.md` | How to Integrate PriceLabs with QloApps Channel Manager | 2026-03-02 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-qloapps-cm) |
@@ -431,7 +434,7 @@
 | `how-to-integrate-pricelabs-with-staynow365.md` | How to Integrate PriceLabs with StayNow365 | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-staynow365) |
 | `how-to-integrate-pricelabs-with-stayntouch.md` | How to Integrate PriceLabs with Stayntouch | 2026-05-11 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-stayntouch) |
 | `stays.md` | How to Integrate PriceLabs with Stays.net | 2026-12-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/stays) |
-| `streamline.md` | How to Integrate PriceLabs with Streamline | 2026-12-24 | [link](https://help.pricelabs.co/portal/en/kb/articles/streamline) |
+| `streamline.md` | How to Integrate PriceLabs with Streamline | 2026-12-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/streamline) |
 | `how-to-integrate-pricelabs-with-suiteclerk.md` | How to Integrate PriceLabs with SuiteClerk | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-suiteclerk) |
 | `supercontrol.md` | How to Integrate PriceLabs with SuperControl | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/supercontrol) |
 | `how-to-integrate-pricelabs-with-superhote.md` | How to Integrate PriceLabs with SuperHote | 2026-10-20 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-superhote) |

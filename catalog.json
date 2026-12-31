@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:33:29-03:00",
+  "generatedAt": "2026-12-31T03:09:17-03:00",
   "portal": "https://help.pricelabs.co/portal/en/kb/pricelabs",
   "portalId": "edbsn6a65fb6613ecea25e5f9bd24b59e7efe893c288067b94478e444869f81bf1b85",
   "locale": "en",
@@ -160,7 +160,7 @@
       "name": "G-M",
       "permalink": "g-m",
       "description": "",
-      "articlesCount": 80,
+      "articlesCount": 81,
       "path": [
         "dynamic-pricing",
         "integration",
@@ -173,7 +173,7 @@
       "name": "N-S",
       "permalink": "n-s",
       "description": "",
-      "articlesCount": 64,
+      "articlesCount": 66,
       "path": [
         "dynamic-pricing",
         "integration",
@@ -1089,7 +1089,7 @@
       "article_id": "388498000073738605",
       "source": "https://help.pricelabs.co/portal/en/kb/articles/introducing-data-driven-dynamic-minimum-night-recommendations",
       "category": "dynamic-pricing/customizations/stay-restrictions",
-      "updated": "2026-12-15",
+      "updated": "2026-12-30",
       "file": "kb/dynamic-pricing/customizations/stay-restrictions/introducing-data-driven-dynamic-minimum-night-recommendations.md"
     },
     {
@@ -2101,6 +2101,15 @@
       "file": "kb/dynamic-pricing/integration/g-m/how-to-integrate-pricelabs-with-gried.md"
     },
     {
+      "title": "How to Integrate PriceLabs with Guest Hub",
+      "permalink": "how-to-integrate-pricelabs-with-guesthub",
+      "article_id": "388498000634355882",
+      "source": "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-guesthub",
+      "category": "dynamic-pricing/integration/g-m",
+      "updated": "2026-12-30",
+      "file": "kb/dynamic-pricing/integration/g-m/how-to-integrate-pricelabs-with-guesthub.md"
+    },
+    {
       "title": "How to integrate PriceLabs with GuestNova",
       "permalink": "how-to-integrate-pricelabs-with-guestnova",
       "article_id": "388498000575133629",
@@ -2758,6 +2767,15 @@
       "file": "kb/dynamic-pricing/integration/n-s/newbook.md"
     },
     {
+      "title": "How to Integrate PriceLabs with NidFlow",
+      "permalink": "how-to-integrate-pricelabs-with-nidflow",
+      "article_id": "388498000634392417",
+      "source": "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-nidflow",
+      "category": "dynamic-pricing/integration/n-s",
+      "updated": "2026-12-30",
+      "file": "kb/dynamic-pricing/integration/n-s/how-to-integrate-pricelabs-with-nidflow.md"
+    },
+    {
       "title": "How to Integrate PriceLabs with Noé",
       "permalink": "noé",
       "article_id": "388498000558951255",
@@ -2846,6 +2864,15 @@
       "category": "dynamic-pricing/integration/n-s",
       "updated": "2025-12-19",
       "file": "kb/dynamic-pricing/integration/n-s/how-to-integrate-pricelabs-with-previo.md"
+    },
+    {
+      "title": "How to Integrate PriceLabs with ProhostAI",
+      "permalink": "how-to-integrate-pricelabs-with-prohostai-21-12-2026",
+      "article_id": "388498000630994712",
+      "source": "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-prohostai-21-12-2026",
+      "category": "dynamic-pricing/integration/n-s",
+      "updated": "2026-12-30",
+      "file": "kb/dynamic-pricing/integration/n-s/how-to-integrate-pricelabs-with-prohostai-21-12-2026.md"
     },
     {
       "title": "How to Integrate PriceLabs with PropertyStack",
@@ -3240,7 +3267,7 @@
       "article_id": "388498000006733091",
       "source": "https://help.pricelabs.co/portal/en/kb/articles/streamline",
       "category": "dynamic-pricing/integration/n-s",
-      "updated": "2026-12-24",
+      "updated": "2026-12-30",
       "file": "kb/dynamic-pricing/integration/n-s/streamline.md"
     },
     {
