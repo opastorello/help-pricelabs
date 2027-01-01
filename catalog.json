@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:09:17-03:00",
+  "generatedAt": "2027-01-01T03:10:04-03:00",
   "portal": "https://help.pricelabs.co/portal/en/kb/pricelabs",
   "portalId": "edbsn6a65fb6613ecea25e5f9bd24b59e7efe893c288067b94478e444869f81bf1b85",
   "locale": "en",
@@ -160,7 +160,7 @@
       "name": "G-M",
       "permalink": "g-m",
       "description": "",
-      "articlesCount": 81,
+      "articlesCount": 82,
       "path": [
         "dynamic-pricing",
         "integration",
@@ -173,7 +173,7 @@
       "name": "N-S",
       "permalink": "n-s",
       "description": "",
-      "articlesCount": 66,
+      "articlesCount": 67,
       "path": [
         "dynamic-pricing",
         "integration",
@@ -2025,7 +2025,7 @@
       "article_id": "388498000604168400",
       "source": "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-hoteboost-with-pricelabs",
       "category": "dynamic-pricing/integration/g-m",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "file": "kb/dynamic-pricing/integration/g-m/how-to-integrate-hoteboost-with-pricelabs.md"
     },
     {
@@ -2045,6 +2045,15 @@
       "category": "dynamic-pricing/integration/g-m",
       "updated": "2026-12-03",
       "file": "kb/dynamic-pricing/integration/g-m/how-to-integrate-kimchee-with-pricelabs.md"
+    },
+    {
+      "title": "How to Integrate Kitospace with PriceLabs",
+      "permalink": "how-to-integrate-kitospace-with-pricelabs",
+      "article_id": "388498000635726574",
+      "source": "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-kitospace-with-pricelabs",
+      "category": "dynamic-pricing/integration/g-m",
+      "updated": "2026-12-31",
+      "file": "kb/dynamic-pricing/integration/g-m/how-to-integrate-kitospace-with-pricelabs.md"
     },
     {
       "title": "How to Integrate New Byte with PriceLabs",
@@ -2747,6 +2756,15 @@
       "category": "dynamic-pricing/integration/general",
       "updated": "2025-04-09",
       "file": "kb/dynamic-pricing/integration/general/pms.md"
+    },
+    {
+      "title": "How to integrate NetsInn with PriceLabs",
+      "permalink": "how-to-integrate-netsinn-with-pricelabs",
+      "article_id": "388498000635678969",
+      "source": "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-netsinn-with-pricelabs",
+      "category": "dynamic-pricing/integration/n-s",
+      "updated": "2026-12-31",
+      "file": "kb/dynamic-pricing/integration/n-s/how-to-integrate-netsinn-with-pricelabs.md"
     },
     {
       "title": "How to Integrate PriceLabs with Net2rent",

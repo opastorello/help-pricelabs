@@ -2,7 +2,7 @@
 
 > Markdown mirror of the [PriceLabs Knowledge Base](https://help.pricelabs.co/portal/en/kb/pricelabs) — auto-updated daily via GitHub Actions.
 
-[![CI](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml) <!-- badge:files -->![488 files](https://img.shields.io/badge/files-488-blue)<!-- /badge --> <!-- badge:date -->![2026-12-31](https://img.shields.io/badge/updated-2026--12--31-green)<!-- /badge -->
+[![CI](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml/badge.svg)](https://github.com/opastorello/help-pricelabs/actions/workflows/update-docs.yml) <!-- badge:files -->![490 files](https://img.shields.io/badge/files-490-blue)<!-- /badge --> <!-- badge:date -->![2027-01-01](https://img.shields.io/badge/updated-2027--01--01-green)<!-- /badge -->
 
 **Source:** https://help.pricelabs.co/portal/en/kb/pricelabs · **Language:** English (original) · **Format:** one `.md` file per article, with YAML frontmatter (title, permalink, updated date and source URL).
 
@@ -13,7 +13,7 @@
 | Directory | Files | Description |
 |---|---|---|
 | `kb/account/` | 15 | Account |
-| `kb/dynamic-pricing/` | 393 | Dynamic Pricing |
+| `kb/dynamic-pricing/` | 395 | Dynamic Pricing |
 | `kb/getting-started-with-pricelabs/` | 8 | Getting Started with PriceLabs |
 | `kb/listing-optimizer/` | 9 | Listing Optimizer |
 | `kb/market-dashboards/` | 27 | Market Research |
@@ -286,9 +286,10 @@
 | `how-to-integrate-hans-with-pricelabs.md` | How to Integrate HANS with PriceLabs | 2026-12-07 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-hans-with-pricelabs) |
 | `how-to-integrate-heroes-pms-with-pricelabs.md` | How to Integrate Heroes PMS with PriceLabs | 2026-12-08 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-heroes-pms-with-pricelabs) |
 | `how-to-integrate-homeflow-with-pricelabs.md` | How to Integrate homeFlow with PriceLabs | 2026-10-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-homeflow-with-pricelabs) |
-| `how-to-integrate-hoteboost-with-pricelabs.md` | How to Integrate Hoteboost with PriceLabs | 2026-10-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-hoteboost-with-pricelabs) |
+| `how-to-integrate-hoteboost-with-pricelabs.md` | How to Integrate Hoteboost with PriceLabs | 2026-12-31 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-hoteboost-with-pricelabs) |
 | `how-to-integrate-inmoshare-with-pricelabs.md` | How to integrate Inmoshare with PriceLabs | 2026-12-08 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-inmoshare-with-pricelabs) |
 | `how-to-integrate-kimchee-with-pricelabs.md` | How to Integrate Kimchee with PriceLabs | 2026-12-03 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-kimchee-with-pricelabs) |
+| `how-to-integrate-kitospace-with-pricelabs.md` | How to Integrate Kitospace with PriceLabs | 2026-12-31 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-kitospace-with-pricelabs) |
 | `how-to-integrate-new-byte-with-pricelabs.md` | How to Integrate New Byte with PriceLabs | 2026-11-05 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-new-byte-with-pricelabs) |
 | `how-to-integrate-pricelabs-with-galaxy-hotels.md` | How to Integrate PriceLabs with Galaxy Hotels | 2025-08-05 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-galaxy-hotels) |
 | `how-to-integrate-pricelabs-with-gatein.md` | How to integrate PriceLabs with GateIn | 2026-09-21 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-gatein) |
@@ -377,6 +378,7 @@
 
 | File | Title | Updated | Source |
 |---|---|---|---|
+| `how-to-integrate-netsinn-with-pricelabs.md` | How to integrate NetsInn with PriceLabs | 2026-12-31 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-netsinn-with-pricelabs) |
 | `how-to-integrate-pricelabs-with-net2rent.md` | How to Integrate PriceLabs with Net2rent | 2025-12-19 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-net2rent) |
 | `newbook.md` | How to Integrate PriceLabs with NewBook | 2026-10-15 | [link](https://help.pricelabs.co/portal/en/kb/articles/newbook) |
 | `how-to-integrate-pricelabs-with-nidflow.md` | How to Integrate PriceLabs with NidFlow | 2026-12-30 | [link](https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-pricelabs-with-nidflow) |

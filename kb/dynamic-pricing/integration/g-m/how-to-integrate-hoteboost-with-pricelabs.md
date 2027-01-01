@@ -4,13 +4,13 @@ permalink: "how-to-integrate-hoteboost-with-pricelabs"
 article_id: "388498000604168400"
 source: "https://help.pricelabs.co/portal/en/kb/articles/how-to-integrate-hoteboost-with-pricelabs"
 category: "dynamic-pricing/integration/g-m"
-updated: "2026-10-30"
+updated: "2026-12-31"
 created: "2026-10-30"
 ---
 
 # How to Integrate Hoteboost with PriceLabs
 
-PriceLabs can send daily rates, check-in/check-out restrictions and minimum stay to HoteBoost for up to 540 days in advance.
+PriceLabs can send daily rates, check-in/check-out restrictions, extra guest fees and minimum stay to HoteBoost for up to 540 days in advance.
 
 ## Feature Availability
 See what features work with your PMS. [**Click here**](https://docs.google.com/spreadsheets/d/1axr1eg93uwQAZBmiC8yKsS20-GrayE6_3e1MWJDoR9M/edit?usp=sharing) to check which customizations are supported for your platform, so you know what options will be available once your listings are connected.
